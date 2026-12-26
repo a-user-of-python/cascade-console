@@ -217,9 +217,8 @@ subscriptions involved anywhere in this project.
 ## Licensing
 
 - **App code** (everything in this repo except `Licenses/` and the
-  OCCT sources it builds against): © the author, **all rights
-  reserved — viewing only**. No use, copying, modification, or
-  redistribution without written permission. See `LICENSE`.
+  OCCT sources it builds against): **Apache-2.0**. See `LICENSE`
+  and `THIRD-PARTY-NOTICES.md`.
 - **Open CASCADE Technology** is **LGPL 2.1 + the Open CASCADE
   exception**, © Open Cascade SAS. The licence texts ship in
   `Licenses/OCCT-LGPL-2.1.txt` and
